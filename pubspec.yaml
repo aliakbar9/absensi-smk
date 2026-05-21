@@ -1,0 +1,46 @@
+name: absensi_smk
+description: "Sistem Presensi Digital SMK Darun Najah berbasis Geofencing dan Biometrik Selfie."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.19.0
+  image_picker: ^1.0.7
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  geolocator: ^13.0.1
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+  geocoding: ^3.0.0
+  url_launcher: ^6.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# Konfigurasi Ikon Aplikasi Profesional
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logoDn.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#4C9F38"
+  adaptive_icon_foreground: "assets/logoDn.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logoDn.png
+    - assets/gambar1.jpeg
+    - assets/gambar2.jpeg
+    - assets/gambar3.jpeg
+    - assets/gambar4.jpeg
+    - assets/gambar5.jpeg
